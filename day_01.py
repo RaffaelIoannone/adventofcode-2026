@@ -3,7 +3,7 @@ from math import prod
 from collections import Counter
 
 def parse_input(input):
-    return [int(line) for line in input.splitlines()]
+    return list(map(int, input.splitlines()))
 
 def part_a(input):
     counted = Counter(parse_input(input))
