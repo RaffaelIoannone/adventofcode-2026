@@ -2,12 +2,15 @@ from aocd import get_data, submit
 from math import prod
 from collections import Counter
 
+def parse_input(input):
+    return [int(line) for line in input.splitlines()]
+
 def part_a(input):
-    counted = Counter(int(line) for line in input.splitlines())
+    counted = Counter(parse_input(input))
     return prod([key for key, _ in counted.most_common(3)])
     
 def part_b(input):
-    counted = Counter(int(line) for line in input.splitlines())
+    counted = Counter(parse_input(input))
     return prod([key for key, _ in counted.most_common()[-3:]])
     
 def main():
